@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 :root {
   --background: #ffffff;
@@ -23,4 +24,72 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 教學頁面文章排版 */
+.tutorial-article h1 {
+  font-size: 2.5rem !important;
+  font-weight: 800 !important;
+  color: #f1f5f9 !important;
+  margin-bottom: 2rem !important;
+  line-height: 1.2 !important;
+}
+
+.tutorial-article h2 {
+  font-size: 2rem !important;
+  font-weight: 700 !important;
+  color: #e2e8f0 !important;
+  margin-top: 4rem !important;
+  margin-bottom: 1.5rem !important;
+  padding-bottom: 0.75rem !important;
+  border-bottom: 2px solid #475569 !important;
+  line-height: 1.3 !important;
+}
+
+.tutorial-article h3 {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  color: #cbd5e1 !important;
+  margin-top: 2.5rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.tutorial-article hr {
+  margin-top: 4rem !important;
+  margin-bottom: 4rem !important;
+  border-color: #475569 !important;
+}
+
+.tutorial-article p {
+  color: #cbd5e1 !important;
+  line-height: 1.9 !important;
+}
+
+.tutorial-article li {
+  color: #cbd5e1 !important;
+}
+
+.tutorial-article strong {
+  color: #f1f5f9 !important;
+}
+
+.tutorial-article code:not(pre code) {
+  background: #334155 !important;
+  color: #f472b6 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  font-size: 0.9em !important;
+}
+
+.tutorial-article pre {
+  background: #1e293b !important;
+  border: 1px solid #475569 !important;
+  border-radius: 12px !important;
+  padding: 1.25rem !important;
+  margin: 1.5rem 0 !important;
+}
+
+.tutorial-article pre code {
+  color: #e2e8f0 !important;
+  font-size: 0.9rem !important;
 }

@@ -1,3 +1,7 @@
+2026/04/15 初次版控至 GitHub（private repo）
+
+2026/04/13 修改首頁預設導向至教學頁面 (`/tutorial`)，並移除首頁舊有內容與關於頁面 (`/about`)
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
