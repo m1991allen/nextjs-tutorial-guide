@@ -1,4 +1,4 @@
-2026/04/15 初次版控至 GitHub（private repo）
+2026/04/15 專案重新命名為 nextjs-tutorial-guide，初次版控至 GitHub（private repo）
 
 2026/04/13 修改首頁預設導向至教學頁面 (`/tutorial`)，並移除首頁舊有內容與關於頁面 (`/about`)
 
