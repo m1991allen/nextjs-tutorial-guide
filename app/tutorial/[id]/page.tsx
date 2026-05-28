@@ -8,6 +8,7 @@ const chapterMap: Record<string, { title: string; file: string; emoji: string }>
   '1': { title: '第 1 章：Next.js 核心觀念', file: '01-Nextjs-Core-Concepts.md', emoji: '🧠' },
   '2': { title: '第 2 章：觀念測驗與實作練習', file: '02-Quizzes-and-Exercises.md', emoji: '📝' },
   '3': { title: '第 3 章：迷你專案實戰指南', file: '03-Mini-Project-Guide.md', emoji: '🚀' },
+  '4': { title: '第 4 章：狀態管理完整指南', file: '04-State-Management.md', emoji: '🗂️' },
 };
 
 // 產生靜態參數，讓 Next.js 知道有哪些頁面

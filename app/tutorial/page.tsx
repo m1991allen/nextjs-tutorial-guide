@@ -23,6 +23,13 @@ const chapters = [
     emoji: '🚀',
     topics: ['Layout 版面配置', '筆記列表頁', 'NoteCard 元件', '動態路由詳情頁'],
   },
+  {
+    id: '4',
+    title: '第 4 章：狀態管理完整指南',
+    description: '釐清 Server / URL / Form / Client 四種狀態的分類與工具選擇。',
+    emoji: '🗂️',
+    topics: ['四種狀態分類', 'URL State', 'useActionState', 'useOptimistic', 'Activity 自動保留'],
+  },
 ];
 
 export default function TutorialIndexPage() {
